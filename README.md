@@ -193,7 +193,21 @@ http://localhost:8501
 - Improve dashboard filtering and reporting.
 - Expand historical match analysis.
 
-## Author
+---
+
+## Dashboard Screenshots
+
+### 1. Live Scores
+Displays match details, series information, venue details, and scorecards.
+
+### 2. Player Statistics
+Displays player profiles, batting statistics, and bowling statistics.
+
+### 3. SQL Analytics
+Provides cricket analytics using SQL queries from the MySQL database.
+
+### 4. CRUD Operations
+Allows users to view, add, update, and delete player profile records.
 
 Developed as a Python, Streamlit, and MySQL cricket analytics project.
 
